@@ -1,0 +1,36 @@
+{
+  "entities": {
+    "Thumbnail": {
+      "title": "Thumbnail",
+      "description": "A generated thumbnail image.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "The ID of the user who generated the thumbnail."
+        },
+        "prompt": {
+          "type": "string",
+          "description": "The prompt used to generate the thumbnail."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "The URL of the generated thumbnail image."
+        },
+        "createdAt": {
+          "type": "timestamp",
+          "description": "The time the thumbnail was generated."
+        }
+      },
+      "required": ["uid", "prompt", "imageUrl", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/thumbnails/{thumbnailId}": {
+      "schema": {
+        "$ref": "#/entities/Thumbnail"
+      },
+      "description": "A collection of generated thumbnails."
+    }
+  }
+}

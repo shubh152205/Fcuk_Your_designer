@@ -1,0 +1,5 @@
+{
+  "name": "GenVibe AI Thumbnail Designer",
+  "description": "A fully functional AI thumbnail designer using Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
